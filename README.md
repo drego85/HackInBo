@@ -47,7 +47,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 - Stealth Domain Generation Algorithm (SDGA): Elevating Malware Stealth and Resilience Beyond Traditional DGA Methods (Rafael Salema Marques) [Slides](./slides/2024.11.16/02_Stealth_Domain_Generation_Algorithm_SDGA_Elevating_Malware_Stealth_and_Resilience_Beyond_Traditional_DGA_Methods.pdf)
 - Applicazioni mobile: [in]sicurezza e supply chain (Denise Nanni e Gabriele D'Angelo) [Slides](./slides/2024.11.16/03_Applicazioni_mobile_in_sicurezza_e_supply_chain.pdf)
 - Offensive Operations as Code: Personal Journey in Innovating and Automating Cloud Infrastructure (Vito De Laurentis) [Slides](./slides/2024.11.16/04_Offensive_Operations_as_Code_Personal_Journey_in_Innovating_and_Automating_Cloud_Infrastructure.pdf)
-- Skynet: Come l'AI (forse) conquisterà il mondo! (Marco Valleri) [Slides](./slides/2024.11.16/05_Skynet_Come_%20l_AI_forse_conquistera_il_mondo.pdf)
+- Skynet: Come l'AI (forse) conquisterà il mondo! (Marco Valleri) [Slides](./slides/2024.11.16/05_Skynet_Come_l_AI_forse_conquistera_il_mondo.pdf)
 
 ### 22nd Edition - 08-06-2024
 
@@ -135,7 +135,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 13th Edition - 09-11-2019
 
-- Tsurugi Linux e l'evoluzione del panorama della Digital Forensics and Incident Response Distribution (Massimiliano Dal Cero - Giovanni Rattaro - Marco Giorgi - Antonio Broi) [Slides](./slides/2019.11.09/01_Tsurugi_Linux_e_l'evoluzione_del_panorama_della_Digital_Forensics_and_Incident_Response_Distribution.pdf)
+- Tsurugi Linux e l'evoluzione del panorama della Digital Forensics and Incident Response Distribution (Massimiliano Dal Cero - Giovanni Rattaro - Marco Giorgi - Antonio Broi) [Slides](./slides/2019.11.09/01_Tsurugi_Linux_e_l_evoluzione_del_panorama_della_Digital_Forensics_and_Incident_Response_Distribution.pdf)
 - Buffer Overflow Demystified (Angelo Dell'Aera) [Slides PDF](./slides/2019.11.09/02_Buffer_Overflow_Demystified.pdf) - [Slides Animate](./slides/2019.11.09/02_Buffer_Overflow_Demystified.key)
 - Awareness by Design (Marilisa Del Vecchio) [Slides](./slides/2019.11.09/03_Awareness_by_Design.pdf)
 - The only way to survive is to automate your SOC (Roberto Sponchioni) [Slides](./slides/2019.11.09/04_The_only_way_to_survive_is_to_automate_your_SOC.pdf)
@@ -157,8 +157,8 @@ Here you can find talks and slides from all past editions, covering topics like 
 - Take a walk in the wild side(-channel) (Enrico Perla) [Slides](./slides/2018.10.27/03_Take_a_walk_in_the_wild_side_channel.pdf)
 - Introducing Bento: your forensic launcher box (Davide Gabrini) [Slides](./slides/2018.10.27/04_Introducing_Bento_your_forensic_launcher_box.pdf)
 - Smartphone usati: scatole nere delle nostre vite (Matteo Redaelli) [Slides](./slides/2018.10.27/05_Smartphone_usati_scatole_nere_delle_nostre-vite.pdf)
-- Conoscere la crittografia...rompendola! (Marco Ortisi) [Slides](./slides/2018.10.27/06_Conoscere_la_crittografia...rompendola.pdf)
-- V!4GR4: Cyber-Crime, Enlarged (Koby Kilimnik) [Slides](./slides/2018.10.27/07_V!4GR4_Cyber_Crime_Enlarged.pdf)
+- Conoscere la crittografia...rompendola! (Marco Ortisi) [Slides](./slides/2018.10.27/06_Conoscere_la_crittografia_rompendola.pdf)
+- V!4GR4: Cyber-Crime, Enlarged (Koby Kilimnik) [Slides](./slides/2018.10.27/07_V_4GR4_Cyber_Crime_Enlarged.pdf)
 
 ### 10th Edition - 26-05-2018 - LAB Edition
 
@@ -174,11 +174,11 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 9th Edition - 14-10-2017
 
-- WannaCry: Il Venerdì Nero (Gianni Amato) [Slides](./slides/2017.10.14/01_WannaCry:_Il_Venerdì_Nero.pdf)
+- WannaCry: Il Venerdì Nero (Gianni Amato) [Slides](./slides/2017.10.14/01_WannaCry_Il_Venerdi_Nero.pdf)
 - Advanced mobile penetration testing with Brida (Federico Dotta) [Slides](./slides/2017.10.14/02_Advanced_mobile_penetration_testing_with_Brida.pdf)
 - Dalla Malware Analysis alla Cyber Threat Information Sharing (Francesco Schifilliti) [Slides](./slides/2017.10.14/03_Dalla_Malware_Analysis_alla_Cyber_Threat_Information_Sharing.pdf)
 - WHID Injector: How to Bring HID Attacks to the Next Level (Luca Bongiorni) [Slides](./slides/2017.10.14/04_WHID_Injector_How_to_Bring_HID_Attacks_to_the_Next_Level.pdf)
-- Automated malware analysis & cuckoo sandbox (Alessandro Tanasi) [Slides](./slides/2017.10.14/05_Automated_malware_analysis_&_cuckoo_sandbox.pdf)
+- Automated malware analysis & cuckoo sandbox (Alessandro Tanasi) [Slides](./slides/2017.10.14/05_Automated_malware_analysis_cuckoo_sandbox.pdf)
 - Malware detection e modellazione comportamentale os agnostic (Stefano Maistri) [Slides](./slides/2017.10.14/06_Malware_detection_e_modellazione_comportamentale_os_agnostic.pdf)
 - Tavola rotonda a cui partecipano Francesca Bosco e Pierluigi Perri
 - Moderatrice dell'intera giornata Yvette Agostini
@@ -189,26 +189,26 @@ Here you can find talks and slides from all past editions, covering topics like 
 - Making vulnerability mining better than "ALLOC[A-Z0-9\_]*\s*\([^,]*,[^;]*[*+-][^>][^;]*\)\s*;” (Valerio Costamagna) [Slides](./slides/2017.05.06/02_Making_vulnerability_mining_better_than.pdf)
 - Go get my/vulnerabilities: an in-depth analysis of go language runtime and the new class of vulnerabilities it introduces (Roberto Clapis) [Slides](./slides/2017.05.06/03_Go_get_my_vulnerabilities_an_in-depth_analysis_of_go_language_runtime_and_the_new_class_of_vulnerabilities_it_introduces.pdf)
 - Da APK al Golden Ticket (Andrea Pierini e Giuseppe Trotta) [Slides](./slides/2017.05.06/04_Da_APK_al_Golden_Ticket.pdf)
-- So we broke all CSPs... You won't guess what happened next! (Michele Spagnuolo) [Slides](./slides/2017.05.06/05_So_we_broke_all_CSPs..._You_won't_guess_what_happened_next.pdf)
-- Phishing: one shot, many victims! (Andrea Draghetti) [Slides](./slides/2017.05.06/06_Phishing_one_shot,_many_victims.pdf)
+- So we broke all CSPs... You won't guess what happened next! (Michele Spagnuolo) [Slides](./slides/2017.05.06/05_So_we_broke_all_CSPs_You_won_t_guess_what_happened_next.pdf)
+- Phishing: one shot, many victims! (Andrea Draghetti) [Slides](./slides/2017.05.06/06_Phishing_one_shot_many_victims.pdf)
 - Tavola rotonda a cui partecipano Giovanni Ziccardi e Alessio Pennasilico
 - Moderatrice dell'intera giornata Yvette Agostini
 
 ### 7th Edition - 29-10-2016
 
-- Cosa c'è che non va? Miti, errori e credenze popolari dietro WAPT (Paolo Perego) [Slides](./slides/2016.10.29/01_Cosa_c'è_che_non_va_Miti,_errori_e_credenze_popolari_dietro_WAPT.pdf)
+- Cosa c'è che non va? Miti, errori e credenze popolari dietro WAPT (Paolo Perego) [Slides](./slides/2016.10.29/01_Cosa_c_e_che_non_va_Miti_errori_e_credenze_popolari_dietro_WAPT.pdf)
 - Make DKOM Attacks Great Again (Mariano Graziano) [Slides](./slides/2016.10.29/02_Make_DKOM_Attacks_Great_Again.pdf)
 - Data Centric Security and Data Protection (Manuela Cianfrone) [Slides](./slides/2016.10.29/03_Data_Centric_Security_and_Data_Protection.pdf)
 - Catch me if you can (Angelo Dall'Aera) [Slides](./slides/2016.10.29/04_Catch_me_if_you_can.pdf)
 - Sicurezza in aziende Agili (Giacomo Collini) [Slides](./slides/2016.10.29/05_Sicurezza_in_aziende_Agili.pdf)
-- Mamma, da grande voglio essere un Penetration Tester… (Simone Onofri) [Slides](./slides/2016.10.29/06_Mamma,_da_grande_voglio_essere_un_Penetration_Tester.pdf)
+- Mamma, da grande voglio essere un Penetration Tester… (Simone Onofri) [Slides](./slides/2016.10.29/06_Mamma_da_grande_voglio_essere_un_Penetration_Tester.pdf)
 - Tavola rotonda a cui partecipa Carola Frediani e Corrado Giustozzi
 - Moderatrice dell'intera giornata Yvette Agostini
 
 ### 6th Edition - 14-05-2016 - LAB Edition
 
-- Bitcoin Forensics, aspetti tecnici e investigativi della criptomoneta (Paolo Dal Checco) [Slides](./slides/2016.05.14/01_Bitcoin_Forensics,_aspetti_tecnici_e_investigativi_della_criptomoneta.pdf)
-- Threat Intelligence and Malware Analysis: two sides of the same coin (Antonio Parata) [Slides](./slides/2016.05.14/02_Threat_Intelligence_and_Malware_Analysis:_two_sides_of_the_same_coin.pdf)
+- Bitcoin Forensics, aspetti tecnici e investigativi della criptomoneta (Paolo Dal Checco) [Slides](./slides/2016.05.14/01_Bitcoin_Forensics_aspetti_tecnici_e_investigativi_della_criptomoneta.pdf)
+- Threat Intelligence and Malware Analysis: two sides of the same coin (Antonio Parata) [Slides](./slides/2016.05.14/02_Threat_Intelligence_and_Malware_Analysis_two_sides_of_the_same_coin.pdf)
 - Cybercrime in the deep web (Marco Balduzzi) [Slides](./slides/2016.05.14/03_Cybercrime_in_the_deep_web.pdf)
 - Gestione degli incidenti informatici (Davide Dante Del Vecchio) [Slides](./slides/2016.05.14/04_Gestione_degli_incidenti_informatici.pdf)
 - Client-side WarGames (Michele Orrù) [Slides](./slides/2016.05.14/05_Client-side_WarGames.pdf)
@@ -220,9 +220,9 @@ Here you can find talks and slides from all past editions, covering topics like 
 ### 5th Edition - 17-10-2015
 
 - DevOoops (Increase awareness around DevOps infra security) (Gianluca Varisco) [Slides](./slides/2015.10.17/01_DevOoops.pdf)
-- Il telefono, la tua voce: Voip e sicurezza (Michele Garribba) [Slides](./slides/2015.10.17/02_Il_telefono,_la_tua_voce_Voip_e_sicurezza.pdf)
+- Il telefono, la tua voce: Voip e sicurezza (Michele Garribba) [Slides](./slides/2015.10.17/02_Il_telefono_la_tua_voce_Voip_e_sicurezza.pdf)
 - The PT Conundrum (and its antisec formulation) (Matteo Falsetti) [Slides](./slides/2015.10.17/03_The_PT_Conundrum.pdf)
-- Smart Grid: Privacy e Sicurezza nella Rete (elettrica) (Giogio Pedrazzi) [Slides](./slides/2015.10.17/04_Smart_Grid:_Privacy_e_Sicurezza_nella_Rete.pdf)
+- Smart Grid: Privacy e Sicurezza nella Rete (elettrica) (Giogio Pedrazzi) [Slides](./slides/2015.10.17/04_Smart_Grid_Privacy_e_Sicurezza_nella_Rete.pdf)
 - La sicurezza dei sistemi safety-critical (Andrea Barizani) - [YouTube](https://www.youtube.com/watch?v=TXQM_rakuxs) [Slides](./slides/2015.10.17/05_La_sicurezza_dei_sistemi_safety-critical.pdf)
 - Data and Network Security in iOS (Andrey Belenko) - [YouTube](https://www.youtube.com/watch?v=R6-YqiXQMX8) [Slides](./slides/2015.10.17/06_Data_and_Network_Security_in_iOS.pdf)
 - La prima arte marziale digitale (Zanshin Tech)
@@ -231,19 +231,19 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 4th Edition - 23-05-2015 - LAB Edition
 
-- Difensori contro Attaccanti: cosa cambiare per non continuare a perdere (Antonio Forzieri) [Slides](./slides/2015.05.23/01_Difensori_contro_Attaccanti:_cosa_cambiare_per_non_continuare_a_perdere.pdf)
-- Dall’anonima sequestri al Ramsonware: vita, morte e miracoli di un malware (Stefano Fratepietro) [Slides](./slides/2015.05.23/02_Dall’anonima_sequestri_al_Ramsonware:_vita,_morte_e_miracoli_di_un_malware.pdf)
-- [cyber|mobile|cloud] Security (& privacy), by Design! (Luca Bechelli) [Slides](./slides/2015.05.23/03_[cyber|mobile|cloud]_Security_(&_privacy),_by_Design!.pdf)
-- Shadow IT, Cloud e Identita': la tempesta perfetta della sicurezza (Giuseppe Paternò) [Slides](./slides/2015.05.23/04_Shadow_IT,_Cloud_e_Identita':_la_tempesta_perfetta_della_sicurezza.pdf/)
-- Dammi il tuo iPhone e ti dirò chi sei! (Mattia Epifani) [Slides](./slides/2015.05.23/05_Dammi_il_tuo_iPhone_e_ti_dirò_chi_sei.pdf)
+- Difensori contro Attaccanti: cosa cambiare per non continuare a perdere (Antonio Forzieri) [Slides](./slides/2015.05.23/01_Difensori_contro_Attaccanti_cosa_cambiare_per_non_continuare_a_perdere.pdf)
+- Dall’anonima sequestri al Ramsonware: vita, morte e miracoli di un malware (Stefano Fratepietro) [Slides](./slides/2015.05.23/02_Dall_anonima_sequestri_al_Ramsonware_vita_morte_e_miracoli_di_un_malware.pdf)
+- [cyber|mobile|cloud] Security (& privacy), by Design! (Luca Bechelli) [Slides](./slides/2015.05.23/03_cyber_mobile_cloud_Security_privacy_by_Design.pdf)
+- Shadow IT, Cloud e Identita': la tempesta perfetta della sicurezza (Giuseppe Paternò) [Slides](./slides/2015.05.23/04_Shadow_IT_Cloud_e_Identita_la_tempesta_perfetta_della_sicurezza.pdf)
+- Dammi il tuo iPhone e ti dirò chi sei! (Mattia Epifani) [Slides](./slides/2015.05.23/05_Dammi_il_tuo_iPhone_e_ti_diro_chi_sei.pdf)
 - Tracking e intelligence per botnet basate su DGA (Stefano Zanero) [Slides](./slides/2015.05.23/06_Tracking_e_intelligence_per_botnet_basate_su_DGA.pdf)
 - Tavola Rotonda a cui partecipa Gabriele Faggioli Presidente del Clusit
 - Moderatrice dell'intera giornata Yvette Agostini
 
 ### 3rd Edition - 11-10-2014
 
-- Come to the Dark Side, we have Apps! (Federico Maggi) [Slides](./slides/2014.10.11/01_Come_to_the_Dark_Side,_we_have_Apps.pdf)
-- CopperDroid: On the Reconstruction of Android Malware Behaviors (Lorenzo Cavallaro) [Slides](./slides/2014.10.11/02_CopperDroid:_On_the_Reconstruction_of_Android_Malware_Behaviors.pdf)
+- Come to the Dark Side, we have Apps! (Federico Maggi) [Slides](./slides/2014.10.11/01_Come_to_the_Dark_Side_we_have_Apps.pdf)
+- CopperDroid: On the Reconstruction of Android Malware Behaviors (Lorenzo Cavallaro) [Slides](./slides/2014.10.11/02_CopperDroid_On_the_Reconstruction_of_Android_Malware_Behaviors.pdf)
 - Reverse Engineering of a Commercial Spyware for iOS and Android (Marco Grassi) [Slides](./slides/2014.10.11/03_Reverse_Engineering_of_a_Commercial_Spyware_for_iOS_and_Android.pdf)
 - Pentesting Android Applications with BackBox 4 (Raffaele Forte) [Slides](./slides/2014.10.11/04_Pentesting_Android_Applications_with_BackBox_4.pdf)
 - iOS e la protezione dal punto di vista della Mobile Forensics (Litiano Piccin) [Slides](./slides/2014.10.11/05_iOS_e_la_protezione_dal_punto_di_vista_della_Mobile_Forensics.pdf)
@@ -264,7 +264,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 1st Edition - 20-09-2013
 
-- Le nuove armi digitali. Aziende ed Enti governativi sono pronti? (Gianni Amato) [Slides](./slides/2013.09.20/01_Le_nuove_armi_digitali._Aziende_ed_Enti_governativi_sono_pronti.pdf)
+- Le nuove armi digitali. Aziende ed Enti governativi sono pronti? (Gianni Amato) [Slides](./slides/2013.09.20/01_Le_nuove_armi_digitali_Aziende_ed_Enti_governativi_sono_pronti.pdf)
 - Hacking Wifi for Fun and Profit (Gianluca Ghettini) [Slides](./slides/2013.09.20/02_Hacking_Wifi_for_Fun_and_Profit.pdf)
 - Di chi sono i miei dati? (Paolo Dal Checco) [Slides](./slides/2013.09.20/03_Di_chi_sono_i_miei_dati.pdf)
 - CyberCrime: come un'azienda può andare in scacco matto (Emanuele Gentili) - No Slides (the presenter didn't authorize disclosure)
@@ -275,7 +275,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 To add new editions or fix broken links, feel free to open a pull request.
 
-> **Note**: Please follow the standard structure for title, speaker, and slides link.
+> **Note**: Please follow the standard structure for title, speaker, and slides link. Use only ASCII letters, digits, underscores, and hyphens in PDF filenames before the `.pdf` extension.
 
 ## ⚖️ License
 
