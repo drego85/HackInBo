@@ -6,6 +6,24 @@
 Welcome to the official archive of HackInBo®, one of the largest cybersecurity conferences in Italy.
 Here you can find talks and slides from all past editions, covering topics like offensive/defensive security, malware, AI, and threat intelligence.
 
+### 27th Edition - 21-11-2026
+
+- Program Analysis (Binary Analysis) in the Age of LLMs (Rodrigo Branco)
+- N-Click N-Day. What's Up? (Paolo Dal Checco, Daniele Scanu, Matteo Vinci)
+- app.alert(1) is the new alert(1): PDFs as a vector to inject JavaScript code in web applications. (Luigi Gubello)
+- 256 Bits on Paper, 32 Bits in Practice: Breaking r543t/ok75 Ransomware Through a CryptoAPI Implementation Flaw (Simone Tonelli)
+- WebMCP: What Can Go Wrong in the Agentic Web? (Simone Onofri)
+- Anatomy of an Android Injector: Defeating ASLR and SELinux with Pure C (Allexandre Francisco Vieira dos Santos)
+
+### 26th Edition - 20-06-2026
+
+- The Evolution of Commercial Spyware on iOS (Matthias Frielingsdorf)
+- Come gestire lo spionaggio con droni da parte di uno Stato estero?  (Gabriele Zanoni e Francesco Marchesani)
+- Eye of the TIGER - Reverse Engineering di un Decoder (Valerio Mancini)
+- Expected Behavior: quando la fiducia diventa vulnerabilità (Massimiliano Dal Cero)
+- Every ride you take - Hacking a City’s Public Transportation (Ignacio Navarro)
+- Dalla risposta alla verifica: l'OSINT come antidoto alla delega cognitiva (Mirko Lapi)
+
 ### 25th Edition - 15-11-2025
 
 - Adventures of Wallet Hacking (Joe Grand) [Slides](./slides/2025.11.15/01_Adventures_of_Wallet_Hacking.pdf)
@@ -16,6 +34,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 - Legitimate Until Proven Otherwise: Emerging Initial Access Techniques (Ettore Bordoni)
 
 ### 24th Edition - 07-06-2025
+
 - Forensic WACE: strumento multi thread per l'Analisi Forense delle CHAT di WhatsApp. (Ugo Lopez, Alessio Palmieri, Daniele Monte) [Slides](./slides/2025.06.07/01_Forensic_WACE_strumento_multi_thread_per_l_Analisi_Forense_delle_CHAT_di_WhatsApp.pdf)
 - Il gap di sicurezza dell'IA: le vulnerabilità specifiche delle APP GenAI. (Gabriele Zanoni) [Slides](./slides/2025.06.07/02_Il_gap_di_sicurezza_dell_IA_le_vulnerabilita_specifiche_delle_APP_GenAI.pdf)
 - I miei primi 25 anni (di Offensive Security) (Igor "KOBA" Falcomatà) [Slides](./slides/2025.06.07/03_I_miei_primi_25_anni_di_Offensive_Security.pdf)
