@@ -253,10 +253,10 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 2nd Edition - 03-05-2014
 
-- Infiltrare, Manipolare, Compromettere e Distruggere: i Social Media come Campo di Battaglia (Andrea Zapparoli Manzoni) [Slides](./slides/2014.03.05/01_Infiltrare_Manipolare_Compromettere_e_Distruggere_i_Social_Media_come_Campo_di_Battaglia.pdf)
-- Grr-osso Guaio a Chinatown (Pasquale Stirparo) [Slides](./slides/2014.03.05/02_Grr-osso_Guaio_a_Chinatown.pdf)
-- La Strategia Italiana in Materia di Cyber Security (Stefano Mele) [Slides](./slides/2014.03.05/03_La_Strategia_Italiana_in_Materia_di_Cyber_Security.pdf)
-- Cyberpiatto del Giorno (Francesco Picasso) [Slides](./slides/2014.03.05/04_Cyber_Piatto_del_Giorno.pdf)
+- Infiltrare, Manipolare, Compromettere e Distruggere: i Social Media come Campo di Battaglia (Andrea Zapparoli Manzoni) [Slides](./slides/2014.05.03/01_Infiltrare_Manipolare_Compromettere_e_Distruggere_i_Social_Media_come_Campo_di_Battaglia.pdf)
+- Grr-osso Guaio a Chinatown (Pasquale Stirparo) [Slides](./slides/2014.05.03/02_Grr-osso_Guaio_a_Chinatown.pdf)
+- La Strategia Italiana in Materia di Cyber Security (Stefano Mele) [Slides](./slides/2014.05.03/03_La_Strategia_Italiana_in_Materia_di_Cyber_Security.pdf)
+- Cyberpiatto del Giorno (Francesco Picasso) [Slides](./slides/2014.05.03/04_Cyber_Piatto_del_Giorno.pdf)
 - Uso, ma specialmente Abuso, delle Tecniche di Investigazione e Sorveglianza Digitale (Andrea Ghirardini) - No Slides
 - Cinquanta Sfumature di Cyber (Corrado Giustozzi) - No Slides
 - Tavola Rotonda a cui partecipano Raul Chiesa e Elena Bassoli
