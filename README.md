@@ -9,7 +9,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 ### 27th Edition - 21-11-2026
 
 - Program Analysis (Binary Analysis) in the Age of LLMs (Rodrigo Branco)
-- N-Click N-Day. What's Up? (Paolo Dal Checco, Daniele Scanu, Matteo Vinci)
+- N-Click N-Day. What's Up? (Paolo Dal Checco, Daniele Scanu, Matteo Vinci) [Slides](./slides/2026.11.21/02_N_Click_N_Day_Whats_Up.pdf)
 - app.alert(1) is the new alert(1): PDFs as a vector to inject JavaScript code in web applications. (Luigi Gubello)
 - 256 Bits on Paper, 32 Bits in Practice: Breaking r543t/ok75 Ransomware Through a CryptoAPI Implementation Flaw (Simone Tonelli)
 - WebMCP: What Can Go Wrong in the Agentic Web? (Simone Onofri)
