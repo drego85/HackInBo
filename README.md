@@ -147,7 +147,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 ### 12th Edition - (HackInBoat Edition) - 02-05 Maggio 2019
 
 - Much Malware, Very Sample (Alessandro Tanasi) [Slides](./slides/2019.05.02/01_Much_malware_vary_sample.pdf)
-- Offensive Security 4 n00bs (Igor Falcomatà e Gianfranco Ciotti) [Slides](./slides/02_Offensive_Security_4_n00bs.pdf) - [VM Kobacrociere](http://hackinboat.tirrenide.net/hackinboat/kobacrociere.ovf.tgz)
+- Offensive Security 4 n00bs (Igor Falcomatà e Gianfranco Ciotti) [Slides](./slides/2019.05.02/02_Offensive_Security_4_n00bs.pdf) - [VM Kobacrociere](http://hackinboat.tirrenide.net/hackinboat/kobacrociere.ovf.tgz)
 - DFIR@HackInBoat (Paolo Dal Checco e Davide Gabrini) [Slides](./slides/2019.05.02/03_Digital_Forensics.pdf)
 
 ### 11th Edition - 27-10-2018
