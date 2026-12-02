@@ -20,7 +20,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 - The Evolution of Commercial Spyware on iOS (Matthias Frielingsdorf)
 - Come gestire lo spionaggio con droni da parte di uno Stato estero?  (Gabriele Zanoni e Francesco Marchesani) [Slides](./slides/2026.06.20/02_come_gestire_lo_spionaggio_con_droni_da_parte_di_uno_Stato_estero.pdf)
 - Eye of the TIGER - Reverse Engineering di un Decoder (Valerio Mancini)
-- Expected Behavior: quando la fiducia diventa vulnerabilità (Massimiliano Dal Cero)
+- Expected Behavior: quando la fiducia diventa vulnerabilità (Massimiliano Dal Cero) [Slides](./slides/2026.06.20/04_Expected_Behavior_quando_la_fiducia_diventa_vulnerabilita.pdf)
 - Every ride you take - Hacking a City’s Public Transportation (Ignacio Navarro)
 - Dalla risposta alla verifica: l'OSINT come antidoto alla delega cognitiva (Mirko Lapi)
 
