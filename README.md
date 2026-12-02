@@ -8,7 +8,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 27th Edition - 21-11-2026
 
-- Program Analysis (Binary Analysis) in the Age of LLMs (Rodrigo Branco)
+- Program Analysis (Binary Analysis) in the Age of LLMs (Rodrigo Branco) [Slides](./slides/2026.11.21/01_Program_Analysis_Binary_Analysis_in_the_Age_of_LLMs.pdf)
 - N-Click N-Day. What's Up? (Paolo Dal Checco, Daniele Scanu, Matteo Vinci) [Slides](./slides/2026.11.21/02_N_Click_N_Day_Whats_Up.pdf)
 - app.alert(1) is the new alert(1): PDFs as a vector to inject JavaScript code in web applications. (Luigi Gubello) [Slides](./slides/2026.11.21/03_app_alert_1_is_the_new_alert_1_PDFs_as_a_vector_to_inject_JavaScript_code_in_web_applications.pdf)
 - 256 Bits on Paper, 32 Bits in Practice: Breaking r543t/ok75 Ransomware Through a CryptoAPI Implementation Flaw (Simone Tonelli)
