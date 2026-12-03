@@ -17,7 +17,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 
 ### 26th Edition - 20-06-2026
 
-- The Evolution of Commercial Spyware on iOS (Matthias Frielingsdorf)
+- The Evolution of Commercial Spyware on iOS (Matthias Frielingsdorf) [Slides](./slides/2026.06.20/01_The_Evolution_of_Commercial_Spyware_on_iOS.pdf)
 - Come gestire lo spionaggio con droni da parte di uno Stato estero?  (Gabriele Zanoni e Francesco Marchesani) [Slides](./slides/2026.06.20/02_come_gestire_lo_spionaggio_con_droni_da_parte_di_uno_Stato_estero.pdf)
 - Eye of the TIGER - Reverse Engineering di un Decoder (Valerio Mancini) [Slides](./slides/2026.06.20/03_Eye_of_the_TIGER_Reverse_Engineering_di_un_Decoder.pdf)
 - Expected Behavior: quando la fiducia diventa vulnerabilità (Massimiliano Dal Cero) [Slides](./slides/2026.06.20/04_Expected_Behavior_quando_la_fiducia_diventa_vulnerabilita.pdf)
