@@ -21,7 +21,7 @@ Here you can find talks and slides from all past editions, covering topics like 
 - Come gestire lo spionaggio con droni da parte di uno Stato estero?  (Gabriele Zanoni e Francesco Marchesani) [Slides](./slides/2026.06.20/02_come_gestire_lo_spionaggio_con_droni_da_parte_di_uno_Stato_estero.pdf)
 - Eye of the TIGER - Reverse Engineering di un Decoder (Valerio Mancini) [Slides](./slides/2026.06.20/03_Eye_of_the_TIGER_Reverse_Engineering_di_un_Decoder.pdf)
 - Expected Behavior: quando la fiducia diventa vulnerabilità (Massimiliano Dal Cero) [Slides](./slides/2026.06.20/04_Expected_Behavior_quando_la_fiducia_diventa_vulnerabilita.pdf)
-- Every ride you take - Hacking a City’s Public Transportation (Ignacio Navarro)
+- Every ride you take - Hacking a City’s Public Transportation (Ignacio Navarro) [Slides](./slides/2026.06.20/05_Every_ride_you_take_Hacking_a_Citys_Public_Transportation.pdf)
 - Dalla risposta alla verifica: l'OSINT come antidoto alla delega cognitiva (Mirko Lapi)
 
 ### 25th Edition - 15-11-2025
